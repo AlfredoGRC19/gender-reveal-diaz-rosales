@@ -10,10 +10,11 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/estilos.css">
+  <link rel="stylesheet" href="css/estilos.css?v=12pm">
 </head>
 <body>
   <main class="phone-wrapper">
-    <!-- PORTADA ORIGINAL: se conserva el diseño que ya aprobaste -->
+  
     <section class="cover-screen" id="cover-screen" aria-label="Portada de la invitación">
       <button class="envelope-hotspot" id="openInvitation" type="button" aria-label="Abrir invitación"></button>
       <p class="cover-hint">Toca el sello para descubrir la invitación</p>
@@ -25,7 +26,7 @@
         <div class="hero-copy">
           <p class="eyebrow">UNA NUEVA AVENTURA ESTÁ POR COMENZAR</p>
           <p class="script-intro">Una dulce espera</p>
-          <h1>GENDER <span>Reveal</span></h1>
+          <h2 class="gender-title"><span>Revelación de Género</span></h2>
           <div class="gold-divider"><span>✦</span></div>
           <p class="hero-message">Hay momentos que se vuelven eternos.<br>Queremos vivir este contigo.</p>
         </div>
@@ -68,13 +69,13 @@
           <h2>Detalles del evento</h2>
           <div class="detail-card">
             <div class="detail-icon">✧</div>
-            <div><span>FECHA Y HORA</span><strong id="event-date-label">Domingo 6 de diciembre de 2026 · 10:00 a. m.</strong></div>
+            <div><span>FECHA Y HORA</span><strong id="event-date-label">Domingo 6 de diciembre de 2026 · 12:00 p. m.</strong></div>
           </div>
           <div class="detail-card">
             <div class="detail-icon">⌖</div>
             <div><span>LUGAR</span><strong id="event-place-label">Valle del Conejo</strong></div>
           </div>
-          <a class="map-button" href="https://maps.app.goo.gl/t8Ar6yi7hh43YfmBA" target="_blank" rel="noopener noreferrer">Ver ubicación en Google Maps ↗</a>
+          <a class="map-button" href="https://maps.app.goo.gl/e3kKUbUwWU98YmDZA" target="_blank" rel="noopener noreferrer">Ver ubicación en Google Maps</a>
         </section>
 
         <section class="rsvp-card">
@@ -97,7 +98,7 @@
       </div>
     </section>
     
-    <!-- 👇 AGREGA ESTOS DOS ELEMENTOS AQUÍ ADENTRO DE <main class="phone-wrapper"> -->
+ 
     <button class="music-toggle-btn" id="musicToggleBtn" aria-label="Reproducir o pausar música">
       <span id="musicIcon">🎵</span>
     </button>
@@ -108,6 +109,7 @@
     </audio>
   </main>
   <script src="js/invitacion.js"></script>
+  <script src="js/invitacion.js?v=12pm"></script>
   
   
 </body>

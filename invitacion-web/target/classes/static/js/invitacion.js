@@ -15,7 +15,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Reproducir la canción "Sparks" desde el inicio al abrir la invitación
     if (audio) {
-      audio.currentTime = 0; // 👈 Esto asegura que empiece desde el principio
+      audio.currentTime = 0; 
       audio.play().then(() => {
         isPlaying = true;
         if (musicIcon) musicIcon.textContent = '⏸';
@@ -50,8 +50,8 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // Evento: 6 de diciembre de 2026 a las 10:00 a. m.
-  const fechaEvento = new Date(2026, 11, 6, 10, 0, 0);
+  
+  const fechaEvento = new Date(2026, 11, 6, 12, 0, 0);
   const countdown = document.getElementById('countdown');
   const pendingDate = document.getElementById('pending-date');
   
